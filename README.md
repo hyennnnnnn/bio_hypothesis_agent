@@ -258,9 +258,6 @@ SIMILARITY_TOP_K = 10     # RAG 검색 결과 수
 3. **이메일 필수**: NCBI Entrez 사용 시 이메일 필수
 4. **학술 목적**: 연구 및 교육 목적으로만 사용
 
-## 🤝 기여
-
-이슈 및 Pull Request 환영합니다!
 
 ## 📄 라이선스
 
@@ -272,5 +269,5 @@ MIT License
 
 ---
 
-**Built with ❤️ using LangChain, LangGraph, and LangSmith**
+**Built with using LangChain, LangGraph, and LangSmith**
 # bio_hypothesis_agent
