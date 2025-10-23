@@ -1,0 +1,35 @@
+# LangChain & LangGraph & LangSmith
+langchain==0.3.13
+langchain-openai==0.2.14
+langchain-community==0.3.13
+langchain-core==0.3.28
+langgraph==0.2.56
+langsmith==0.2.0
+langchain-text-splitters>=0.3.3,<0.4.0
+
+# Vector Store
+langchain-chroma==0.1.4
+chromadb==0.5.23
+
+# Bio Tools
+biopython==1.84
+xmltodict==0.14.2
+
+# Search
+tavily-python==0.5.0
+
+# Utilities
+python-dotenv==1.0.1
+requests==2.32.3
+beautifulsoup4==4.12.3
+
+# Data processing - Python 3.11 호환 버전
+pandas>=2.1.0
+numpy>=1.24.0,<2.0.0
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Web UI
+streamlit>=1.31.0
